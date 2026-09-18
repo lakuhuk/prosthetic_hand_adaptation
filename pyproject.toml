@@ -1,0 +1,18 @@
+[project]
+name = "prosthetic-hand-adaptation"
+version = "0.1.0"
+description = "Adaptive EMG prosthetic hand controller study in MuJoCo"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib>=3.9",
+    "mujoco>=3.2,<4",
+    "numpy>=2",
+    "pillow>=10",
+    "scipy>=1.14",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[project.optional-dependencies]
+sensor = ["pyserial>=3.5"]
