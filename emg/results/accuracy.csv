@@ -1,0 +1,21 @@
+condition,minute,Threshold,Classifier,Adaptive
+Stable replay,1,65.451,96.852,96.852
+Stable replay,2,66.366,96.725,98.067
+Stable replay,3,65.197,96.806,98.16
+Stable replay,4,65.278,96.725,98.333
+Stable replay,5,64.85,96.829,97.928
+Stable replay,6,65.301,96.562,98.252
+Stable replay,7,65.579,96.991,98.09
+Stable replay,8,64.873,96.806,98.148
+Stable replay,9,64.931,96.701,98.056
+Stable replay,10,65.162,96.748,98.345
+Gain falls to 45%,1,65.451,96.447,96.447
+Gain falls to 45%,2,63.97,95.139,97.558
+Gain falls to 45%,3,61.875,93.461,97.488
+Gain falls to 45%,4,59.977,90.938,97.685
+Gain falls to 45%,5,55.903,87.801,97.35
+Gain falls to 45%,6,50.891,83.252,97.488
+Gain falls to 45%,7,46.435,75.567,97.211
+Gain falls to 45%,8,41.956,65.764,97.164
+Gain falls to 45%,9,36.921,54.56,97.106
+Gain falls to 45%,10,32.384,42.5,97.188
